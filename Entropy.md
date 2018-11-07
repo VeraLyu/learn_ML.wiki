@@ -24,7 +24,7 @@ REF:https://www.zhihu.com/question/22178202 thanks to D. Han from Tsinghua Unive
 
     H(x)=-sum(p(x)*log(p(x)))
 
-1. entropy properties
+2. entropy properties
 
    1. uncertainty function log(p(x)) is a monacially decreasing function, if probability is high, uncertainty will be low.
    1. non-negative: questions need to ask will be greater than 0
