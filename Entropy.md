@@ -1,11 +1,11 @@
 REF:https://www.zhihu.com/question/22178202 thanks to D. Han from Tsinghua University
 
 1. What is entropy?
-    "how many questions do we need to ask to clarify a thing (how many bits do we need)" is entropy.
-    Suppose we have A B C D for teams in a football game with its probability to win of 1/2, 1/4, 1/8, 1/8. How many questions do we need to ask to know who won the game? to make the questions we ask as least as possible, we start from the most probable.
-     if it is A, we need to ask 1 question:"is it A who won the game?"
-     if it is B, we need to ask 2 questions:"is it A who won the game?""is it B who won the game?"
-     if it is C, we need to ask 3 questions:"is it A?""is it B?""is it C?"
+  "how many questions do we need to ask to clarify a thing (how many bits do we need)" is entropy.
+  Suppose we have A B C D for teams in a football game with its probability to win of 1/2, 1/4, 1/8, 1/8. How many questions do we need to ask to know who won the game? to make the questions we ask as least as possible, we start from the most probable.
+  if it is A, we need to ask 1 question:"is it A who won the game?"
+  if it is B, we need to ask 2 questions:"is it A who won the game?""is it B who won the game?"
+  if it is C, we need to ask 3 questions:"is it A?""is it B?""is it C?"
      if it is D, we need to ask *3 questions* too:"is it A? is it B? is it c?"
     So in total, we need to ask:
       1/2*1+1/4*2+1/8*3+1/8*3
