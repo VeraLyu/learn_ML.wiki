@@ -29,3 +29,17 @@ REF:https://www.zhihu.com/question/22178202 thanks to D. Han from Tsinghua Unive
    1. uncertainty function log(p(x)) is a monacially decreasing function, if probability is high, uncertainty will be low.
    1. non-negative: questions need to ask will be greater than 0
    1. entropy of two independent incident is the sum of each entropy. 
+
+3. empirical entropy
+
+how many (questions) bits need to identify/clarify a incident based on training data
+
+4. conditional entropy
+
+when incident A happens, the entropy of incident Y, which means when we know it is A, how many questions do we need to ask to know it is Y? 
+
+If very few questions need to be asked when we knew condition A happened, it means A feature is very useful.
+
+which we define:
+
+    g(Y,A) = H(Y) - H(Y|A)
